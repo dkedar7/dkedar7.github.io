@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dkedar7.github.io/sitemap.xml
+Sitemap: https://dkedar7.github.io/langstage-docs/sitemap.xml
+Sitemap: https://dkedar7.github.io/dstory/sitemap.xml
+Sitemap: https://dkedar7.github.io/pyshala/sitemap.xml
+Sitemap: https://dkedar7.github.io/streamlit-mcp/sitemap.xml
